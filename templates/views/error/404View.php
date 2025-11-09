@@ -1,4 +1,12 @@
 <?php require_once INCLUDES . 'inc_header.php'; ?>
+<?php
+if (isset($error)) {
+    echo "<pre>";
+    var_dump($error);
+    echo "</pre>";
+}
+?>
+
 
     <div class="container">
         <h1 class="text-center mb-4">Error</h1>

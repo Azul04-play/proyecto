@@ -1,25 +1,18 @@
 <?php
 
-// Clase View: Maneja la renderización de vistas en el sistema MVC
 class View {
-    
-    // Método estático para renderizar vistas
-    // $view: nombre de la vista a mostrar
-    // $data: array con datos que se pasarán a la vista
-    public static function render ($view, $data = []) {
-        
-        // Convertir el array asociativo en objeto para facilitar el acceso
-        // Ejemplo: $producto['nombre'] se convierte en $producto->nombre
+
+    public static function render($view, $data = []) {
+
         $d = to_Object($data);
 
-        // Verificar si existe el archivo de vista específico del controlador
-        if ( is_file(VIEWS.CONTROLLER.DS.$view.'.php')) {
-            // Si existe, incluir y mostrar la vista solicitada
-            require_once VIEWS.CONTROLLER.DS.$view.'.php';
+        $file = VIEWS . CONTROLLER . DS . $view . '.php';
+
+        if (is_file($file)) {
+            require_once $file;
         } else {
-            // Si no existe, mostrar la vista de error 404
+            // Cargar la vista de error 404 REAL
             require_once VIEWS . 'error' . DS . '404View.php';
         }
-
     }
 }

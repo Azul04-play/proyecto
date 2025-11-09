@@ -13,6 +13,10 @@
             </div>
             <div class="card-body">
                 <form method="POST" action="<?= URL ?>todo/store">
+                    <!-- Campo oculto para el ESTADO INICIAL (Pendiente = ID 1) -->
+                    <!-- Asumimos que 1 es el ID para "pendiente" en la tabla 'estados' -->
+                    <input type="hidden" name="id_estado" value="1"> 
+                    
                     <div class="mb-3">
                         <label for="task" class="form-label">Tarea *</label>
                         <input type="text" class="form-control" id="task" name="task" 
@@ -22,15 +26,17 @@
                     <div class="mb-3">
                         <label for="description" class="form-label">Descripción</label>
                         <textarea class="form-control" id="description" name="description" 
-                                  rows="3" placeholder="Detalles adicionales (opcional)"></textarea>
+                                 rows="3" placeholder="Detalles adicionales (opcional)"></textarea>
                     </div>
                     
                     <div class="mb-3">
-                        <label for="priority" class="form-label">Prioridad</label>
-                        <select class="form-select" id="priority" name="priority">
-                            <option value="low">🟢 Baja</option>
-                            <option value="medium" selected>🟡 Media</option>
-                            <option value="high">🔴 Alta</option>
+                        <label for="id_prioridad" class="form-label">Prioridad</label>
+                        <!-- [CORRECCIÓN] Cambiado el name a id_prioridad -->
+                        <select class="form-select" id="id_prioridad" name="id_prioridad">
+                            <!-- [CORRECCIÓN] Valores cambiados a IDs numéricos -->
+                            <option value="1">🟢 Baja</option>
+                            <option value="2" selected>🟡 Media</option>
+                            <option value="3">🔴 Alta</option>
                         </select>
                     </div>
                     

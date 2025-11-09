@@ -1,6 +1,5 @@
 <?php require_once INCLUDES . 'inc_header.php'; ?>
 
-<!-- Mostrar notificaciones toast -->
 <?= Toast::flash() ?>
 
 <div class="row justify-content-center">
@@ -24,15 +23,16 @@
                     <div class="mb-3">
                         <label for="description" class="form-label">Descripción</label>
                         <textarea class="form-control" id="description" name="description" 
-                                  rows="3" placeholder="Detalles adicionales (opcional)"><?= htmlspecialchars($data['todo']['description']) ?></textarea>
+                                 rows="3" placeholder="Detalles adicionales (opcional)"><?= htmlspecialchars($data['todo']['description']) ?></textarea>
                     </div>
                     
                     <div class="mb-3">
-                        <label for="priority" class="form-label">Prioridad</label>
-                        <select class="form-select" id="priority" name="priority">
-                            <option value="low" <?= $data['todo']['priority'] == 'low' ? 'selected' : '' ?>>🟢 Baja</option>
-                            <option value="medium" <?= $data['todo']['priority'] == 'medium' ? 'selected' : '' ?>>🟡 Media</option>
-                            <option value="high" <?= $data['todo']['priority'] == 'high' ? 'selected' : '' ?>>🔴 Alta</option>
+                        <label for="id_prioridad" class="form-label">Prioridad</label>
+                        <select class="form-select" id="id_prioridad" name="id_prioridad">
+                            
+                            <option value="1" <?= $data['todo']['id_prioridad'] == 1 ? 'selected' : '' ?>>🟢 Baja</option>
+                            <option value="2" <?= $data['todo']['id_prioridad'] == 2 ? 'selected' : '' ?>>🟡 Media</option>
+                            <option value="3" <?= $data['todo']['id_prioridad'] == 3 ? 'selected' : '' ?>>🔴 Alta</option>
                         </select>
                     </div>
                     

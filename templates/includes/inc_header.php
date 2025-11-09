@@ -55,20 +55,28 @@
                         Inicio
                     </a>
                 </li>
+                 <li class="nav-item">
+                    <a class="nav-link" href="<?= URL ?>todo/add">
+                        Nueva Tarea
+                    </a>
+                </li>
                 <li class="nav-item">
                     <a class="nav-link" href="<?= URL ?>todo">
                         Todo List
                     </a>
                 </li>
-            </ul>
-            
-            <ul class="navbar-nav">
+
                 <li class="nav-item">
-                    <a class="nav-link" href="<?= URL ?>todo/add">
-                        Nueva Tarea
-                    </a>
-                </li>
+          <a class="nav-link" href="<?= URL ?>estados">
+            Gestión de Estados
+          </a>
+        </li>
+
+
+               
+
             </ul>
+       
         </div>
     </div>
 </nav>

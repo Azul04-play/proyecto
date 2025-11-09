@@ -1,4 +1,7 @@
 <?php
+ini_set('display_errors', 1);
+ini_set('display_startup_errors', 1);
+error_reporting(E_ALL);
 
 // Configuración principal del framework
 // Centraliza todas las constantes para facilitar el mantenimiento
